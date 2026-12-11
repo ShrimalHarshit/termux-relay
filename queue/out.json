@@ -1,8 +1,8 @@
 {
-  "id": "f999571b",
-  "cmd": "termux-battery-status",
+  "id": "3e06d374",
+  "cmd": "termux-toast 'Cloud agent connected'",
   "returncode": 0,
-  "stdout": "{\n  \"present\": true,\n  \"technology\": \"Li-poly\",\n  \"health\": \"GOOD\",\n  \"plugged\": \"PLUGGED_AC\",\n  \"status\": \"CHARGING\",\n  \"temperature\": 35.2,\n  \"voltage\": 4111,\n  \"current\": -2150000,\n  \"current_average\": null,\n  \"percentage\": 55,\n  \"level\": 55,\n  \"scale\": 100,\n  \"charge_counter\": 3346000,\n  \"energy\": null,\n  \"cycle\": 68\n}\n",
+  "stdout": "",
   "stderr": "",
-  "timestamp": 1796961023
+  "timestamp": 1796961033
 }
