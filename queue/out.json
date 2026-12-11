@@ -1,8 +1,8 @@
 {
-  "id": "0f587ddb",
-  "cmd": "termux-toast 'Cloud agent connected'",
-  "returncode": 0,
-  "stdout": "",
+  "id": "d40558e4",
+  "cmd": "cd ~/downloads/strataview-files-termux && pwd && ls -la && echo ---- && find . -maxdepth 3 -not -path \"./target/*\" -not -path \"./.git/*\" -not -path \"./node_modules/*\" | sort | head -90 && echo ---- && du -sh . target 2>/dev/null",
+  "returncode": 1,
+  "stdout": "/data/data/com.termux/files/home/downloads/strataview-files-termux\ntotal 4352\ndrwxrwx---.  2 u0_a376 u0_a376    3452 Dec 11 09:12 .\ndrwx------. 48 u0_a376 u0_a376    8192 Dec 11 09:24 ..\n-rw-rw----.  1 u0_a376 u0_a376    1080 Dec 11 09:12 LICENSE\n-rw-rw----.  1 u0_a376 u0_a376    4313 Dec 11 09:12 README.md\n-rw-rw----.  1 u0_a376 u0_a376    9892 Dec 11 09:12 files-bench.py\n-rw-rw----.  1 u0_a376 u0_a376   11211 Dec 11 09:12 files-benchmark-summaries.json\n-rw-rw----.  1 u0_a376 u0_a376    5069 Dec 11 09:12 files-benchmarks.md\n-rw-rw----.  1 u0_a376 u0_a376  866368 Dec 11 09:12 files-probe\n-rw-rw----.  1 u0_a376 u0_a376 3528032 Dec 11 09:12 strataview\n----\n.\n./LICENSE\n./README.md\n./files-bench.py\n./files-benchmark-summaries.json\n./files-benchmarks.md\n./files-probe\n./strataview\n----\n4.3M\t.\n",
   "stderr": "",
-  "timestamp": 1796961359
+  "timestamp": 1796961368
 }
