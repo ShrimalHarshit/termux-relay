@@ -1,1 +1,1 @@
-{"id": "8a190e62", "cmd": "cd ~/downloads/strataview-files-termux && cat files-benchmarks.md"}
+{"id": "81f7d2e0", "cmd": "cd ~/downloads/strataview-files-termux && chmod +x strataview files-probe && ./strataview --version && (./files-probe --help 2>&1 | head -8); python3 --version; cp --version | head -1; echo cores=$(nproc); df -h ~ | tail -1; df -i ~ | tail -1; termux-battery-status | tr -d \"\\n \"; echo; which strace hyperfine rg 2>&1 | head -3; uname -r; getprop ro.product.model"}
