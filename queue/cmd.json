@@ -1,1 +1,1 @@
-{"id": "d40558e4", "cmd": "cd ~/downloads/strataview-files-termux && pwd && ls -la && echo ---- && find . -maxdepth 3 -not -path \"./target/*\" -not -path \"./.git/*\" -not -path \"./node_modules/*\" | sort | head -90 && echo ---- && du -sh . target 2>/dev/null"}
+{"id": "b01c3576", "cmd": "cd ~/downloads/strataview-files-termux && cat README.md"}
