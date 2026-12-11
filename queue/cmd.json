@@ -1,1 +1,1 @@
-{"id": "61b82787", "cmd": "cd ~/downloads/strataview-files-termux && sed -n 140,260p files-bench.py"}
+{"id": "8a190e62", "cmd": "cd ~/downloads/strataview-files-termux && cat files-benchmarks.md"}
