@@ -1,8 +1,8 @@
 {
-  "id": "4250a02a",
-  "cmd": "cd ~/downloads/strataview-files-termux && rm -f /tmp/none 2>/dev/null; setsid nohup python3 files-bench.py --browser ./strataview --probe ./files-probe --root \"$HOME\" --entries 1000 10000 100000 500000 --statx --strace --note \"Xiaomi 17 25113PN0EI Android 17 Termux, f2fs private storage, battery 59% charging 35.7C, 8 cores, warm cache\" --out xiaomi-private.json > bench-private.log 2>&1 < /dev/null & sleep 2; echo started pid=$!; date",
+  "id": "56a552ba",
+  "cmd": "cd ~/downloads/strataview-files-termux && date && ps -o pid,etime,cmd -p 27562 2>/dev/null | cut -c1-90; ls -la bench-private.log xiaomi-private.json 2>&1 | cut -c1-110; tail -c 400 bench-private.log; ls -d ~/strataview-files-bench-* 2>/dev/null | head -2; termux-battery-status | tr -d \"\\n \" | grep -o \"temperature[^,]*\"",
   "returncode": 0,
-  "stdout": "started pid=27562\nFri Dec 11 09:27:25 IST 2026\n",
+  "stdout": "Fri Dec 11 09:28:37 IST 2026\n  PID     ELAPSED CMD\n27562       01:15 python3 /data/data/com.termux/files/usr/bin/python3 files-bench.py --bro\nls: cannot access 'xiaomi-private.json': No such file or directory\n-rw-------. 1 u0_a376 u0_a376 0 Dec 11 09:27 bench-private.log\n/data/data/com.termux/files/home/strataview-files-bench-hq_wwh5a\ntemperature\":36.4\n",
   "stderr": "",
-  "timestamp": 1796961445
+  "timestamp": 1796961518
 }
