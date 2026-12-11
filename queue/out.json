@@ -1,8 +1,8 @@
 {
-  "id": "81f7d2e0",
-  "cmd": "cd ~/downloads/strataview-files-termux && chmod +x strataview files-probe && ./strataview --version && (./files-probe --help 2>&1 | head -8); python3 --version; cp --version | head -1; echo cores=$(nproc); df -h ~ | tail -1; df -i ~ | tail -1; termux-battery-status | tr -d \"\\n \"; echo; which strace hyperfine rg 2>&1 | head -3; uname -r; getprop ro.product.model",
+  "id": "4250a02a",
+  "cmd": "cd ~/downloads/strataview-files-termux && rm -f /tmp/none 2>/dev/null; setsid nohup python3 files-bench.py --browser ./strataview --probe ./files-probe --root \"$HOME\" --entries 1000 10000 100000 500000 --statx --strace --note \"Xiaomi 17 25113PN0EI Android 17 Termux, f2fs private storage, battery 59% charging 35.7C, 8 cores, warm cache\" --out xiaomi-private.json > bench-private.log 2>&1 < /dev/null & sleep 2; echo started pid=$!; date",
   "returncode": 0,
-  "stdout": "strataview 0.1.0\nMeasure directory and transfer operations in Strataview Files\n\nUsage: files-probe <COMMAND>\n\nCommands:\n  list  \n  copy  \n  help  Print this message or the help of the given subcommand(s)\nPython 3.13.13\ncp (GNU coreutils) 9.11\ncores=8\n/dev/block/dm-60 477G 242G  235G  51% /data/misc/profiles/ref/com.termux\n/dev/block/dm-60 11880957 1111804 10769153   10% /data/misc/profiles/ref/com.termux\n{\"present\":true,\"technology\":\"Li-poly\",\"health\":\"GOOD\",\"plugged\":\"PLUGGED_AC\",\"status\":\"CHARGING\",\"temperature\":35.7,\"voltage\":4085,\"current\":-2036000,\"current_average\":null,\"percentage\":59,\"level\":59,\"scale\":100,\"charge_counter\":3584000,\"energy\":null,\"cycle\":68}\n/system/bin/strace\n/data/data/com.termux/files/usr/bin/hyperfine\n/data/data/com.termux/files/usr/bin/rg\n6.12.69-android16-6-gc8366273ff73-ab15162216-4k\n25113PN0EI\n",
+  "stdout": "started pid=27562\nFri Dec 11 09:27:25 IST 2026\n",
   "stderr": "",
-  "timestamp": 1796961426
+  "timestamp": 1796961445
 }
