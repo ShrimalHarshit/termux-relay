@@ -1,8 +1,8 @@
 {
-  "id": "bd0a4c7d",
-  "cmd": "date; cd ~/downloads/strataview-files-termux && ls -la bench-private.log xiaomi-private.json 2>&1 | cut -c1-100",
+  "id": "f1fb6ab3",
+  "cmd": "date; cd ~/downloads/strataview-files-termux && ls -la bench-private.log xiaomi-private.json 2>&1 | cut -c1-100; echo ---LOG; tail -c 800 bench-private.log; echo; ls -d ~/strataview-files-bench-* 2>/dev/null | wc -l; termux-battery-status | tr -d \"\\n \" | grep -o \"temperature[^,]*\"",
   "returncode": 0,
-  "stdout": "Sat Dec 12 10:54:46 IST 2026\n-rw-------. 1 u0_a376 u0_a376 5333 Dec 11 09:31 bench-private.log\n-rw-------. 1 u0_a376 u0_a376 5333 Dec 11 09:31 xiaomi-private.json\n",
+  "stdout": "Sat Dec 12 10:55:05 IST 2026\n-rw-------. 1 u0_a376 u0_a376 5333 Dec 11 09:31 bench-private.log\n-rw-------. 1 u0_a376 u0_a376 5333 Dec 11 09:31 xiaomi-private.json\n---LOG\n   \"strataview_kernel_bytes\": [\n        64000,\n        64000,\n        64000,\n        64000,\n        64000,\n        64000,\n        64000,\n        64000,\n        64000,\n        64000\n      ],\n      \"cp_ms\": {\n        \"min\": 38.68,\n        \"median\": 66.202,\n        \"max\": 118.568\n      }\n    },\n    \"large\": {\n      \"files\": 1,\n      \"bytes\": 134217728,\n      \"strataview_ms\": {\n        \"min\": 62.865,\n        \"median\": 95.973,\n        \"max\": 102.555\n      },\n      \"strataview_kernel_bytes\": [\n        134217728,\n        134217728,\n        134217728,\n        134217728,\n        134217728,\n        134217728,\n        134217728,\n        134217728,\n        134217728,\n        134217728\n      ],\n      \"cp_ms\": {\n        \"min\": 67.206,\n        \"median\": 97.222,\n        \"max\": 137.773\n      }\n    }\n  }\n}\n\n0\ntemperature\":40.4\n",
   "stderr": "",
-  "timestamp": 1797053086
+  "timestamp": 1797053106
 }
