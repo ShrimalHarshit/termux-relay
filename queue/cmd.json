@@ -1,1 +1,1 @@
-{"id": "bd0a4c7d", "cmd": "date; cd ~/downloads/strataview-files-termux && ls -la bench-private.log xiaomi-private.json 2>&1 | cut -c1-100"}
+{"id": "f1fb6ab3", "cmd": "date; cd ~/downloads/strataview-files-termux && ls -la bench-private.log xiaomi-private.json 2>&1 | cut -c1-100; echo ---LOG; tail -c 800 bench-private.log; echo; ls -d ~/strataview-files-bench-* 2>/dev/null | wc -l; termux-battery-status | tr -d \"\\n \" | grep -o \"temperature[^,]*\""}
