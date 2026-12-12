@@ -1,1 +1,1 @@
-{"id": "c6aae14d", "cmd": "date; ps aux | grep -c \"[f]iles-bench\"; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100"}
+{"id": "c0ea7722", "cmd": "date; ps aux | grep \"[f]iles-bench\\|[f]iles-probe\\| [c]p \" | cut -c60-200 | tail -3; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100"}
