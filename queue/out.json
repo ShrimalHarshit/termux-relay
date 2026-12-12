@@ -1,8 +1,8 @@
 {
-  "id": "c6aae14d",
-  "cmd": "date; ps aux | grep -c \"[f]iles-bench\"; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100",
+  "id": "c0ea7722",
+  "cmd": "date; ps aux | grep \"[f]iles-bench\\|[f]iles-probe\\| [c]p \" | cut -c60-200 | tail -3; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100",
   "returncode": 0,
-  "stdout": "Sat Dec 12 22:59:40 IST 2026\n0\n-rw-------. 1 u0_a376 u0_a376 5610 Dec 12 11:40 /data/data/com.termux/files/home/downloads/stratavie\n",
+  "stdout": "Sat Dec 12 23:03:45 IST 2026\n-rw-------. 1 u0_a376 u0_a376 5610 Dec 12 11:40 /data/data/com.termux/files/home/downloads/stratavie\n",
   "stderr": "",
-  "timestamp": 1797096580
+  "timestamp": 1797096825
 }
