@@ -1,1 +1,1 @@
-{"id": "f4492c82", "cmd": "ls ~/storage/ 2>&1 | head; ls ~/storage/shared 2>&1 | head -8; df -h ~/storage/shared/Download 2>&1 | tail -1; pkg --version 2>&1 | head -1; apt-cache policy yazi nnn strace 2>/dev/null | grep -E \"^[a-z]|Candidate\" | tr \"\\n\" \" \"; echo; termux-battery-status | tr -d \"\\n \" | grep -o \"temperature[^,]*\""}
+{"id": "5d9f2283", "cmd": "cd ~ && DEBIAN_FRONTEND=noninteractive setsid nohup pkg install -y strace yazi nnn > ~/pkg-install-sv.log 2>&1 < /dev/null & sleep 20; tail -n 6 ~/pkg-install-sv.log | cut -c1-150"}
