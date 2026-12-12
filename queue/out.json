@@ -1,8 +1,8 @@
 {
-  "id": "9d9dd15f",
-  "cmd": "date; ps aux | grep \"[f]iles-probe\" | awk \"{print \\$NF, \\$(NF-1), \\$(NF-2), \\$(NF-3)}\" | cut -c1-100 | tail -2; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100",
+  "id": "16d040cd",
+  "cmd": "date; ps aux | grep -c \"[f]iles-bench\"; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100",
   "returncode": 0,
-  "stdout": "Sat Dec 12 11:30:06 IST 2026\nxiaomi-shared.json --out cache warm\n/data/data/com.termux/files/home/storage/shared/Download/strataview-files-bench-_v2ojkby/destination\nls: cannot access '/data/data/com.termux/files/home/downloads/strataview-files-termux/xiaomi-shared.\n",
+  "stdout": "Sat Dec 12 11:32:14 IST 2026\n2\nls: cannot access '/data/data/com.termux/files/home/downloads/strataview-files-termux/xiaomi-shared.\n",
   "stderr": "",
-  "timestamp": 1797055206
+  "timestamp": 1797055334
 }
