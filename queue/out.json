@@ -1,8 +1,8 @@
 {
-  "id": "aee8eb89",
-  "cmd": "date; ps aux | grep \"[f]iles-bench\\|[f]iles-probe\" | cut -c1-140 | tail -3; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100",
+  "id": "9d9dd15f",
+  "cmd": "date; ps aux | grep \"[f]iles-probe\" | awk \"{print \\$NF, \\$(NF-1), \\$(NF-2), \\$(NF-3)}\" | cut -c1-100 | tail -2; ls -la ~/downloads/strataview-files-termux/xiaomi-shared.json 2>&1 | cut -c1-100",
   "returncode": 0,
-  "stdout": "Sat Dec 12 11:26:15 IST 2026\nu0_a376    890  3.2  0.1 10926364 11732 ?      S<s   1970   0:48 python3 /data/data/com.termux/files/usr/bin/python3 files-bench.py --browse\nu0_a376  23996 14.6  0.0 10776264 4688 ?       R<    1970   0:00 /data/data/com.termux/files/home/downloads/strataview-files-termux/files-pr\nls: cannot access '/data/data/com.termux/files/home/downloads/strataview-files-termux/xiaomi-shared.\n",
+  "stdout": "Sat Dec 12 11:30:06 IST 2026\nxiaomi-shared.json --out cache warm\n/data/data/com.termux/files/home/storage/shared/Download/strataview-files-bench-_v2ojkby/destination\nls: cannot access '/data/data/com.termux/files/home/downloads/strataview-files-termux/xiaomi-shared.\n",
   "stderr": "",
-  "timestamp": 1797054975
+  "timestamp": 1797055206
 }
