@@ -1,8 +1,8 @@
 {
-  "id": "91cb695d",
-  "cmd": "cd ~/downloads/strataview-files-termux && python3 -c \"\nimport json\nd=json.load(open(\\\"compare-private.json\\\"))\nprint(d[\\\"note\\\"]); print(d[\\\"tools\\\"])\nfor n,row in d[\\\"directories\\\"].items():\n    print(\\\"DIR\\\",n)\n    for t,x in row.items():\n        f=x.get(\\\"first_row_ms\\\"); m=x.get(\\\"resident_mib_after_500ms\\\")\n        print(\\\"  %-11s failed=%s first_row min/med/max=%s memory=%s\\\"%(t,x[\\\"failed\\\"], (f[\\\"min\\\"],f[\\\"median\\\"],f[\\\"max\\\"]) if f else None, (m[\\\"min\\\"],m[\\\"median\\\"],m[\\\"max\\\"]) if m else None))\n\"",
+  "id": "c810149a",
+  "cmd": "cd ~/downloads/strataview-files-termux; (setsid nohup python3 compare-browsers.py --root \"$HOME/storage/shared/Download\" --entries 1000 10000 --runs 10 --timeout 20 --note \"Xiaomi 17 Android 17 Termux, shared storage /storage/emulated/0/Download (FUSE), battery 100% discharging, about 34C, warm cache\" --out compare-shared.json > compare-shared.log 2>&1 < /dev/null &) ; sleep 2; date; ps aux | grep -c \"[c]ompare-browsers\"",
   "returncode": 0,
-  "stdout": "Xiaomi 17 Android 17 Termux, private f2fs storage, battery 100% discharging, 34C, warm cache\n{'strataview': ['strataview 0.1.0'], 'nnn': ['usage: nnn [OPTIONS] [PATH]'], 'yazi': ['Yazi 26.5.6 (termux 2026-05-21)']}\nDIR 10000\n  strataview  failed=0 first_row min/med/max=(16.891, 21.738, 25.336) memory=(6.199, 6.289, 6.414)\n  nnn         failed=0 first_row min/med/max=(61.226, 75.103, 82.969) memory=(16.18, 16.232, 16.27)\n  yazi        failed=0 first_row min/med/max=(243.443, 278.957, 300.811) memory=(31.793, 33.791, 35.383)\nDIR 100000\n  strataview  failed=0 first_row min/med/max=(20.574, 23.018, 26.329) memory=(6.059, 6.094, 6.227)\n  nnn         failed=0 first_row min/med/max=(1446.518, 1925.343, 1959.87) memory=(63.789, 63.832, 63.918)\n  yazi        failed=0 first_row min/med/max=(1977.328, 2153.176, 5071.596) memory=(80.074, 86.75, 93.055)\n",
+  "stdout": "Sun Dec 13 09:02:05 IST 2026\n2\n",
   "stderr": "",
-  "timestamp": 1797132711
+  "timestamp": 1797132725
 }
