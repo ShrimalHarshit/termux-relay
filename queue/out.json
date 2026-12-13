@@ -1,8 +1,8 @@
 {
-  "id": "22372885",
-  "cmd": "cd ~/downloads/strataview-files-termux && setsid nohup python3 compare-browsers.py --root \"$HOME\" --entries 10000 100000 --runs 10 --note \"Xiaomi 17 Android 17 Termux, private f2fs storage, battery 100% discharging, 34C, warm cache\" --out compare-private.json > compare-private.log 2>&1 < /dev/null & sleep 25; cat compare-private.log | cut -c1-400",
+  "id": "8b3f12c9",
+  "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; cut -c1-300 compare-private.log",
   "returncode": 0,
-  "stdout": "",
-  "stderr": "cat: compare-private.log: No such file or directory\n",
-  "timestamp": 1797132579
+  "stdout": "Sun Dec 13 09:00:20 IST 2026\n1\n10000 {\"strataview\": {\"failed\": 0, \"first_row_ms\": {\"min\": 16.891, \"median\": 21.738, \"max\": 25.336, \"n\": 10}, \"resident_mib_after_500ms\": {\"min\": 6.199, \"median\": 6.289, \"max\": 6.414, \"n\": 10}}, \"nnn\": {\"failed\": 0, \"first_row_ms\": {\"min\": 61.226, \"median\": 75.103, \"max\": 82.969, \"n\": 10}, \"resident\n",
+  "stderr": "",
+  "timestamp": 1797132620
 }
