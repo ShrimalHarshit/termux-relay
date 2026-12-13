@@ -1,0 +1,749 @@
+{
+  "shared": {
+    "platform": "Android-17-aarch64-64bit-ELF",
+    "getdents": [
+      {
+        "4": {
+          "calls_including_eof": 45,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "11": 1,
+            "23": 43
+          },
+          "bytes_per_nonempty_return": {
+            "440": 1,
+            "920": 43
+          },
+          "mean_rows_per_nonempty_return": 22.727272727272727,
+          "checksum": "65247ba92ad78c7f"
+        },
+        "16": {
+          "calls_including_eof": 45,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "11": 1,
+            "23": 43
+          },
+          "bytes_per_nonempty_return": {
+            "440": 1,
+            "920": 43
+          },
+          "mean_rows_per_nonempty_return": 22.727272727272727,
+          "checksum": "65247ba92ad78c7f"
+        },
+        "32": {
+          "calls_including_eof": 45,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "11": 1,
+            "23": 43
+          },
+          "bytes_per_nonempty_return": {
+            "440": 1,
+            "920": 43
+          },
+          "mean_rows_per_nonempty_return": 22.727272727272727,
+          "checksum": "65247ba92ad78c7f"
+        },
+        "64": {
+          "calls_including_eof": 45,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "11": 1,
+            "23": 43
+          },
+          "bytes_per_nonempty_return": {
+            "440": 1,
+            "920": 43
+          },
+          "mean_rows_per_nonempty_return": 22.727272727272727,
+          "checksum": "65247ba92ad78c7f"
+        },
+        "128": {
+          "calls_including_eof": 45,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "11": 1,
+            "23": 43
+          },
+          "bytes_per_nonempty_return": {
+            "440": 1,
+            "920": 43
+          },
+          "mean_rows_per_nonempty_return": 22.727272727272727,
+          "checksum": "65247ba92ad78c7f"
+        },
+        "256": {
+          "calls_including_eof": 45,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "11": 1,
+            "23": 43
+          },
+          "bytes_per_nonempty_return": {
+            "440": 1,
+            "920": 43
+          },
+          "mean_rows_per_nonempty_return": 22.727272727272727,
+          "checksum": "65247ba92ad78c7f"
+        },
+        "1024": {
+          "calls_including_eof": 45,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "11": 1,
+            "23": 43
+          },
+          "bytes_per_nonempty_return": {
+            "440": 1,
+            "920": 43
+          },
+          "mean_rows_per_nonempty_return": 22.727272727272727,
+          "checksum": "65247ba92ad78c7f"
+        }
+      },
+      {
+        "4": {
+          "calls_including_eof": 436,
+          "rows": 10000,
+          "rows_per_nonempty_return": {
+            "18": 1,
+            "23": 434
+          },
+          "bytes_per_nonempty_return": {
+            "720": 1,
+            "920": 336,
+            "928": 92,
+            "936": 6
+          },
+          "mean_rows_per_nonempty_return": 22.988505747126435,
+          "checksum": "4a9c8ff8bf1f5272"
+        },
+        "16": {
+          "calls_including_eof": 436,
+          "rows": 10000,
+          "rows_per_nonempty_return": {
+            "18": 1,
+            "23": 434
+          },
+          "bytes_per_nonempty_return": {
+            "720": 1,
+            "920": 336,
+            "928": 92,
+            "936": 6
+          },
+          "mean_rows_per_nonempty_return": 22.988505747126435,
+          "checksum": "4a9c8ff8bf1f5272"
+        },
+        "32": {
+          "calls_including_eof": 436,
+          "rows": 10000,
+          "rows_per_nonempty_return": {
+            "18": 1,
+            "23": 434
+          },
+          "bytes_per_nonempty_return": {
+            "720": 1,
+            "920": 336,
+            "928": 92,
+            "936": 6
+          },
+          "mean_rows_per_nonempty_return": 22.988505747126435,
+          "checksum": "4a9c8ff8bf1f5272"
+        },
+        "64": {
+          "calls_including_eof": 436,
+          "rows": 10000,
+          "rows_per_nonempty_return": {
+            "18": 1,
+            "23": 434
+          },
+          "bytes_per_nonempty_return": {
+            "720": 1,
+            "920": 336,
+            "928": 92,
+            "936": 6
+          },
+          "mean_rows_per_nonempty_return": 22.988505747126435,
+          "checksum": "4a9c8ff8bf1f5272"
+        },
+        "128": {
+          "calls_including_eof": 436,
+          "rows": 10000,
+          "rows_per_nonempty_return": {
+            "18": 1,
+            "23": 434
+          },
+          "bytes_per_nonempty_return": {
+            "720": 1,
+            "920": 336,
+            "928": 92,
+            "936": 6
+          },
+          "mean_rows_per_nonempty_return": 22.988505747126435,
+          "checksum": "4a9c8ff8bf1f5272"
+        },
+        "256": {
+          "calls_including_eof": 436,
+          "rows": 10000,
+          "rows_per_nonempty_return": {
+            "18": 1,
+            "23": 434
+          },
+          "bytes_per_nonempty_return": {
+            "720": 1,
+            "920": 336,
+            "928": 92,
+            "936": 6
+          },
+          "mean_rows_per_nonempty_return": 22.988505747126435,
+          "checksum": "4a9c8ff8bf1f5272"
+        },
+        "1024": {
+          "calls_including_eof": 436,
+          "rows": 10000,
+          "rows_per_nonempty_return": {
+            "18": 1,
+            "23": 434
+          },
+          "bytes_per_nonempty_return": {
+            "720": 1,
+            "920": 336,
+            "928": 92,
+            "936": 6
+          },
+          "mean_rows_per_nonempty_return": 22.988505747126435,
+          "checksum": "4a9c8ff8bf1f5272"
+        }
+      }
+    ],
+    "cache_mtime": {
+      "create": [
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 28000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 20000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 8000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 8000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 8000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 8000000,
+          "identity_same": true
+        }
+      ],
+      "rename": [
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 8000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 8000000,
+          "identity_same": true
+        }
+      ],
+      "rewrite_child": [
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        }
+      ],
+      "remove": [
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        }
+      ]
+    },
+    "io_uring": {
+      "exit": -31
+    }
+  },
+  "private": {
+    "platform": "Android-17-aarch64-64bit-ELF",
+    "getdents": [
+      {
+        "4": {
+          "calls_including_eof": 11,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "85": 1,
+            "100": 1,
+            "101": 1,
+            "102": 7
+          },
+          "bytes_per_nonempty_return": {
+            "3408": 1,
+            "4064": 2,
+            "4080": 2,
+            "4088": 5
+          },
+          "mean_rows_per_nonempty_return": 100.0,
+          "checksum": "b462358b98d9ecc3"
+        },
+        "16": {
+          "calls_including_eof": 4,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "185": 1,
+            "407": 1,
+            "408": 1
+          },
+          "bytes_per_nonempty_return": {
+            "7416": 1,
+            "16360": 2
+          },
+          "mean_rows_per_nonempty_return": 333.3333333333333,
+          "checksum": "b462358b98d9ecc3"
+        },
+        "32": {
+          "calls_including_eof": 3,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "184": 1,
+            "816": 1
+          },
+          "bytes_per_nonempty_return": {
+            "7376": 1,
+            "32760": 1
+          },
+          "mean_rows_per_nonempty_return": 500.0,
+          "checksum": "b462358b98d9ecc3"
+        },
+        "64": {
+          "calls_including_eof": 2,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "1000": 1
+          },
+          "bytes_per_nonempty_return": {
+            "40136": 1
+          },
+          "mean_rows_per_nonempty_return": 1000.0,
+          "checksum": "b462358b98d9ecc3"
+        },
+        "128": {
+          "calls_including_eof": 2,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "1000": 1
+          },
+          "bytes_per_nonempty_return": {
+            "40136": 1
+          },
+          "mean_rows_per_nonempty_return": 1000.0,
+          "checksum": "b462358b98d9ecc3"
+        },
+        "256": {
+          "calls_including_eof": 2,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "1000": 1
+          },
+          "bytes_per_nonempty_return": {
+            "40136": 1
+          },
+          "mean_rows_per_nonempty_return": 1000.0,
+          "checksum": "b462358b98d9ecc3"
+        },
+        "1024": {
+          "calls_including_eof": 2,
+          "rows": 1000,
+          "rows_per_nonempty_return": {
+            "1000": 1
+          },
+          "bytes_per_nonempty_return": {
+            "40136": 1
+          },
+          "mean_rows_per_nonempty_return": 1000.0,
+          "checksum": "b462358b98d9ecc3"
+        }
+      }
+    ],
+    "cache_mtime": {
+      "create": [
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        }
+      ],
+      "rename": [
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        }
+      ],
+      "rewrite_child": [
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        }
+      ],
+      "remove": [
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": true,
+          "delta_ns": 4000000,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        },
+        {
+          "directory_mtime_changed": false,
+          "delta_ns": 0,
+          "identity_same": true
+        }
+      ]
+    },
+    "io_uring": {
+      "exit": -31
+    }
+  }
+}
