@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-13",
+  "title": "Phase 2 \u00b7 In-app race",
+  "status": "implemented, phone timing pending",
+  "change": "The Race screen runs one warm-up and five rounds per selected backend. It measures listing, copy, deletion of the verified copy and move; restores the source outside timing; and saves JSON in test/results. Each accepted operation checks the full count, sizes, and sampled SHA-256. CPU, memory, JankStats, battery and Perfetto markers are included.",
+  "evidence": "The phone verified the generated S1 corpus independently before the app install. No in-app timing has been recorded.",
+  "limits": "First-row layout time is a proxy. Use system tracing for actual rendered frame timing. MediaStore requires fixture visibility before its timing is eligible."
+}
