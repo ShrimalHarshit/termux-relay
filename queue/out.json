@@ -1,8 +1,8 @@
 {
-  "id": "ade5a44a",
-  "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; cut -c1-260 compare-shared.log 2>/dev/null | head -3",
+  "id": "4cc56ff6",
+  "cmd": "cd ~/downloads/strataview-files-termux && python3 -c \"\nimport json\nd=json.load(open(\\\"compare-shared.json\\\"))\nprint(d[\\\"note\\\"])\nfor n,row in d[\\\"directories\\\"].items():\n    print(\\\"DIR\\\",n)\n    for t,x in row.items():\n        f=x.get(\\\"first_row_ms\\\"); m=x.get(\\\"resident_mib_after_500ms\\\")\n        print(\\\"  %-11s failed=%s first_row min/med/max=%s memory=%s\\\"%(t,x[\\\"failed\\\"], (f[\\\"min\\\"],f[\\\"median\\\"],f[\\\"max\\\"]) if f else None, (m[\\\"min\\\"],m[\\\"median\\\"],m[\\\"max\\\"]) if m else None))\n\"; ls ~/storage/shared/Download | grep -c \"strataview-compare\\|strataview-files-bench\"; termux-battery-status | tr -d \"\\n \" | grep -o \"temperature[^,]*\"",
   "returncode": 0,
-  "stdout": "Sun Dec 13 09:05:36 IST 2026\n0\n1000 {\"strataview\": {\"failed\": 0, \"first_row_ms\": {\"min\": 16.983, \"median\": 22.131, \"max\": 23.384, \"n\": 10}, \"resident_mib_after_500ms\": {\"min\": 6.191, \"median\": 6.283, \"max\": 6.398, \"n\": 10}}, \"nnn\": {\"failed\": 0, \"first_row_ms\": {\"min\": 19.482, \"median\": 46.\n10000 {\"strataview\": {\"failed\": 0, \"first_row_ms\": {\"min\": 13.176, \"median\": 27.77, \"max\": 44.571, \"n\": 10}, \"resident_mib_after_500ms\": {\"min\": 6.055, \"median\": 6.129, \"max\": 6.289, \"n\": 10}}, \"nnn\": {\"failed\": 0, \"first_row_ms\": {\"min\": 432.646, \"median\": 46\n{\n",
+  "stdout": "Xiaomi 17 Android 17 Termux, shared storage /storage/emulated/0/Download (FUSE), battery 100% discharging, about 34C, warm cache\nDIR 1000\n  strataview  failed=0 first_row min/med/max=(16.983, 22.131, 23.384) memory=(6.191, 6.283, 6.398)\n  nnn         failed=0 first_row min/med/max=(19.482, 46.416, 70.047) memory=(5.02, 5.096, 5.113)\n  yazi        failed=0 first_row min/med/max=(56.605, 80.05, 134.898) memory=(19.93, 20.297, 20.633)\nDIR 10000\n  strataview  failed=0 first_row min/med/max=(13.176, 27.77, 44.571) memory=(6.055, 6.129, 6.289)\n  nnn         failed=0 first_row min/med/max=(432.646, 463.322, 529.117) memory=(16.152, 16.191, 16.277)\n  yazi        failed=0 first_row min/med/max=(747.808, 789.779, 835.342) memory=(31.355, 34.463, 35.367)\n0\ntemperature\":37.1\n",
   "stderr": "",
-  "timestamp": 1797132936
+  "timestamp": 1797132945
 }
