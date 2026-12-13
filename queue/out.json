@@ -1,8 +1,8 @@
 {
-  "id": "7b960dad1bfe",
-  "cmd": "uname -a",
+  "id": "ee635137363b",
+  "cmd": "printf '%s\\n' '== Device =='; getprop ro.product.model; getprop ro.build.version.release; getprop ro.build.version.sdk; for p in /storage/emulated/0/Download \"$HOME/storage/shared/Download\"; do if [ -d \"$p\" ]; then realpath \"$p\"; stat -f -c '%T' \"$p\"; df -Pk \"$p\" | tail -n 1; else printf '%s unavailable\\n' \"$p\"; fi; done; printf '%s\\n' '== Tools =='; for t in rustc cargo clang python3 timeout strace nnn yazi cp; do command -v \"$t\" || true; done; printf '%s\\n' '== Project =='; cd \"$HOME/downloads/strataview-files-termux\" && find . -maxdepth 2 -type f -printf '%P %s bytes\\n' | sort | head -n 100",
   "returncode": 0,
-  "stdout": "Linux localhost 6.12.69-android16-6-gc8366273ff73-ab15162216-4k #1 SMP PREEMPT Tue Apr  7 18:37:45 UTC 2026 aarch64 Android\n",
+  "stdout": "== Device ==\n25113PN0EI\n17\n37\n/storage/emulated/0/Download\nfuse\n/dev/fuse        500367340 269888916 230347352      54% /storage/emulated\n/storage/emulated/0/Download\nfuse\n/dev/fuse        500367340 269888916 230347352      54% /storage/emulated\n== Tools ==\n/data/data/com.termux/files/usr/bin/rustc\n/data/data/com.termux/files/usr/bin/cargo\n/data/data/com.termux/files/usr/bin/clang\n/data/data/com.termux/files/usr/bin/python3\n/data/data/com.termux/files/usr/bin/timeout\n/data/data/com.termux/files/usr/bin/strace\n/data/data/com.termux/files/usr/bin/nnn\n/data/data/com.termux/files/usr/bin/yazi\n/data/data/com.termux/files/usr/bin/cp\n== Project ==\nLICENSE 1080 bytes\nREADME.md 4313 bytes\n__pycache__/compare-browsers.cpython-313.pyc 9126 bytes\nbench-private.log 5333 bytes\nbench-shared.log 5610 bytes\ncompare-browsers.py 5015 bytes\ncompare-private.json 2328 bytes\ncompare-private.log 3468 bytes\ncompare-shared.json 2351 bytes\ncompare-shared.log 3478 bytes\nfiles-bench.py 9892 bytes\nfiles-benchmark-summaries.json 11211 bytes\nfiles-benchmarks.md 5069 bytes\nfiles-probe 866368 bytes\nprivate.json 4853 bytes\nshared-bench.log 5413 bytes\nshared.json 4039 bytes\nshared_stage1.json 3132 bytes\nshared_stage2.json 2281 bytes\nstrataview 3528032 bytes\nxiaomi-private.json 5333 bytes\nxiaomi-shared.json 5610 bytes\n",
   "stderr": "",
-  "timestamp": 1797148502
+  "timestamp": 1797148532
 }
