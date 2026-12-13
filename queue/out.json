@@ -1,8 +1,8 @@
 {
-  "id": "6a9585e91c824110a45284ebf2a95f87",
-  "cmd": "termux-toast 'Codex connected'",
+  "id": "c85434c1adff4701809f707279320146",
+  "cmd": "p=\"$HOME/downloads/strataview-files-termux/research-20261213-FEOeCp\"; for key in confirm-shared control-private; do if [ -f \"$p/$key.exit\" ]; then printf '%s exit=' \"$key\"; cat \"$p/$key.exit\"; if [ -f \"$p/$key.json\" ]; then wc -c < \"$p/$key.json\"; fi; else printf '%s missing exit marker\\n' \"$key\"; fi; done; for tool in strace nnn yazi termux-battery-status; do command -v \"$tool\" || true; done; f=\"$HOME/strataview-test-pVzDT0/strataview-files-viewport/shared-run-ifZp2G/viewport.json\"; if [ -f \"$f\" ]; then printf 'manual_viewport_bytes='; wc -c < \"$f\"; fi",
   "returncode": 0,
-  "stdout": "",
+  "stdout": "confirm-shared exit=0\n62775\ncontrol-private exit=0\n61344\n/data/data/com.termux/files/usr/bin/strace\n/data/data/com.termux/files/usr/bin/nnn\n/data/data/com.termux/files/usr/bin/yazi\n/data/data/com.termux/files/usr/bin/termux-battery-status\nmanual_viewport_bytes=55273\n",
   "stderr": "",
-  "timestamp": 1797161710
+  "timestamp": 1797161757
 }
