@@ -1,1 +1,1 @@
-{"id": "ed5545cc49b9", "cmd": "uname -a"}
+{"id": "47c2f36a", "cmd": "date; termux-battery-status | tr -d \"\\n \" | grep -o \"percentage[^,]*\\|temperature[^,]*\\|status[^,]*\" | tr \"\\n\" \" \""}
