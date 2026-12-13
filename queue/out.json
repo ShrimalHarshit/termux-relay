@@ -1,8 +1,8 @@
 {
-  "id": "325fc822",
-  "cmd": "cd ~/downloads/strataview-files-termux; timeout 5 nnn -V < /dev/null; timeout 5 yazi --version < /dev/null | head -1; ls ~/storage/shared/Download 2>/dev/null | grep -c \"strataview-files-bench\\|strataview-compare\"; ls -d ~/strataview-files-bench-* 2>/dev/null | wc -l; termux-battery-status | tr -d \"\\n \" | grep -o \"percentage[^,]*\\|temperature[^,]*\\|status[^,]*\" | tr \"\\n\" \" \"",
+  "id": "22372885",
+  "cmd": "cd ~/downloads/strataview-files-termux && setsid nohup python3 compare-browsers.py --root \"$HOME\" --entries 10000 100000 --runs 10 --note \"Xiaomi 17 Android 17 Termux, private f2fs storage, battery 100% discharging, 34C, warm cache\" --out compare-private.json > compare-private.log 2>&1 < /dev/null & sleep 25; cat compare-private.log | cut -c1-400",
   "returncode": 0,
-  "stdout": "5.2\n0\n0\nstatus\":\"DISCHARGING\" temperature\":34.1 percentage\":100 ",
-  "stderr": "",
-  "timestamp": 1797132542
+  "stdout": "",
+  "stderr": "cat: compare-private.log: No such file or directory\n",
+  "timestamp": 1797132579
 }
