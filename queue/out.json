@@ -1,8 +1,8 @@
 {
-  "id": "ed5545cc49b9",
-  "cmd": "uname -a",
+  "id": "47c2f36a",
+  "cmd": "date; termux-battery-status | tr -d \"\\n \" | grep -o \"percentage[^,]*\\|temperature[^,]*\\|status[^,]*\" | tr \"\\n\" \" \"",
   "returncode": 0,
-  "stdout": "Linux localhost 6.12.69-android16-6-gc8366273ff73-ab15162216-4k #1 SMP PREEMPT Tue Apr  7 18:37:45 UTC 2026 aarch64 Android\n",
+  "stdout": "Sun Dec 13 17:04:15 IST 2026\nstatus\":\"DISCHARGING\" temperature\":31.0 percentage\":47 ",
   "stderr": "",
-  "timestamp": 1797161625
+  "timestamp": 1797161656
 }
