@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-13",
+  "title": "Phase 0 \u00b7 APK delivery",
+  "app": "app.strataview.files",
+  "version": "0.1.0",
+  "abi": "arm64-v8a",
+  "apk_bytes": 2781325,
+  "sha256": "00f4a0de74cd5b220e8845c1f2a48d694efc7f6566ff21ff2b5b9fc5ad2f478a",
+  "signature_verified": true,
+  "elf_zip_alignment_bytes": 16384,
+  "build": "Cloud execution of Android CI build script",
+  "github_actions": "workflow added; workspace has no linked source repository",
+  "relay_artifact": "artifacts/strataview-files-0.1.0-arm64.apk",
+  "termux_download": "/storage/emulated/0/Download/strataview-files-0.1.0-arm64.apk",
+  "termux_hash_verified": true,
+  "installation": "requires user action"
+}
