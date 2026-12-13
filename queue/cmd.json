@@ -1,1 +1,1 @@
-{"id": "8b3f12c9", "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; cut -c1-300 compare-private.log"}
+{"id": "1feff47e", "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; ls -la compare-private.json 2>&1 | cut -c1-90"}
