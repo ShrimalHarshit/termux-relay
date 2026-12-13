@@ -1,8 +1,8 @@
 {
-  "id": "c810149a",
-  "cmd": "cd ~/downloads/strataview-files-termux; (setsid nohup python3 compare-browsers.py --root \"$HOME/storage/shared/Download\" --entries 1000 10000 --runs 10 --timeout 20 --note \"Xiaomi 17 Android 17 Termux, shared storage /storage/emulated/0/Download (FUSE), battery 100% discharging, about 34C, warm cache\" --out compare-shared.json > compare-shared.log 2>&1 < /dev/null &) ; sleep 2; date; ps aux | grep -c \"[c]ompare-browsers\"",
+  "id": "ade5a44a",
+  "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; cut -c1-260 compare-shared.log 2>/dev/null | head -3",
   "returncode": 0,
-  "stdout": "Sun Dec 13 09:02:05 IST 2026\n2\n",
+  "stdout": "Sun Dec 13 09:05:36 IST 2026\n0\n1000 {\"strataview\": {\"failed\": 0, \"first_row_ms\": {\"min\": 16.983, \"median\": 22.131, \"max\": 23.384, \"n\": 10}, \"resident_mib_after_500ms\": {\"min\": 6.191, \"median\": 6.283, \"max\": 6.398, \"n\": 10}}, \"nnn\": {\"failed\": 0, \"first_row_ms\": {\"min\": 19.482, \"median\": 46.\n10000 {\"strataview\": {\"failed\": 0, \"first_row_ms\": {\"min\": 13.176, \"median\": 27.77, \"max\": 44.571, \"n\": 10}, \"resident_mib_after_500ms\": {\"min\": 6.055, \"median\": 6.129, \"max\": 6.289, \"n\": 10}}, \"nnn\": {\"failed\": 0, \"first_row_ms\": {\"min\": 432.646, \"median\": 46\n{\n",
   "stderr": "",
-  "timestamp": 1797132725
+  "timestamp": 1797132936
 }
