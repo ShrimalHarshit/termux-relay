@@ -1,8 +1,8 @@
 {
-  "id": "8b3f12c9",
-  "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; cut -c1-300 compare-private.log",
+  "id": "1feff47e",
+  "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; ls -la compare-private.json 2>&1 | cut -c1-90",
   "returncode": 0,
-  "stdout": "Sun Dec 13 09:00:20 IST 2026\n1\n10000 {\"strataview\": {\"failed\": 0, \"first_row_ms\": {\"min\": 16.891, \"median\": 21.738, \"max\": 25.336, \"n\": 10}, \"resident_mib_after_500ms\": {\"min\": 6.199, \"median\": 6.289, \"max\": 6.414, \"n\": 10}}, \"nnn\": {\"failed\": 0, \"first_row_ms\": {\"min\": 61.226, \"median\": 75.103, \"max\": 82.969, \"n\": 10}, \"resident\n",
+  "stdout": "Sun Dec 13 09:01:42 IST 2026\n0\n-rw-------. 1 u0_a376 u0_a376 2328 Dec 13 09:00 compare-private.json\n",
   "stderr": "",
-  "timestamp": 1797132620
+  "timestamp": 1797132702
 }
