@@ -1,8 +1,8 @@
 {
-  "id": "2b29be3f2246455e869e554232d3f077",
-  "cmd": "set -eu\ncd \"$HOME/downloads/strataview-files-termux/strataview-c-phase-T0bWy1\"\ntest -f idle.exit\ntest ! -e idle-private.pid\nsetsid nohup sh -c 'timeout -k 5s 720s python3 viewport.py --browser \"$HOME/strataview-test-pVzDT0/strataview-files-viewport/strataview\" --root \"$PWD\" --entries 1000 --runs 10 --strategies std-memory std-idle-blocking --idle-seconds 10 --measure-charge --out idle-private.json; rc=$?; printf \"%s\\n\" \"$rc\" > idle-private.exit.tmp; mv idle-private.exit.tmp idle-private.exit; exit \"$rc\"' > idle-private.log 2>&1 < /dev/null &\nprintf '%s\\n' \"$!\" > idle-private.pid\nprintf 'private idle pid=%s\\n' \"$!\"",
+  "id": "2b56cea47e314ebbb2a572a72d285d61",
+  "cmd": "cd \"$HOME/downloads/strataview-files-termux/strataview-c-phase-T0bWy1\" || exit; if [ -f idle-private.exit ]; then printf 'idle-private exit='; cat idle-private.exit; else ps -p \"$(cat idle-private.pid)\" -o pid,stat,etime,args | cut -c1-160; fi; tail -6 idle-private.log",
   "returncode": 0,
-  "stdout": "private idle pid=15989\n",
+  "stdout": "  PID STAT     ELAPSED COMMAND\n15989 Ss         03:35 sh /data/data/com.termux/files/usr/bin/sh -c timeout -k 5s 720s python3 viewport.py --browser \"$HOME/strataview-test-pVzDT0/strataview-fi\nstd-idle-blocking run=7 valid=True first_pty_row_ms=22.002239005814772\nstd-memory run=8 valid=True first_pty_row_ms=18.859688003431074\nstd-idle-blocking run=8 valid=True first_pty_row_ms=21.254011000564788\nstd-idle-blocking run=9 valid=True first_pty_row_ms=16.066197997133713\nstd-memory run=9 valid=True first_pty_row_ms=13.09302099980414\nstd-idle-blocking run=10 valid=True first_pty_row_ms=9.45515599596547\n",
   "stderr": "",
-  "timestamp": 1797162839
+  "timestamp": 1797163054
 }
