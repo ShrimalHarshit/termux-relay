@@ -1,1 +1,1 @@
-{"id": "22372885", "cmd": "cd ~/downloads/strataview-files-termux && setsid nohup python3 compare-browsers.py --root \"$HOME\" --entries 10000 100000 --runs 10 --note \"Xiaomi 17 Android 17 Termux, private f2fs storage, battery 100% discharging, 34C, warm cache\" --out compare-private.json > compare-private.log 2>&1 < /dev/null & sleep 25; cat compare-private.log | cut -c1-400"}
+{"id": "8b3f12c9", "cmd": "cd ~/downloads/strataview-files-termux; date; ps aux | grep -c \"[c]ompare-browsers\"; cut -c1-300 compare-private.log"}
