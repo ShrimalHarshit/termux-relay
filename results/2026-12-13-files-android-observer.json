@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-13",
+  "title": "Phase 3 \u00b7 Independent Termux observer",
+  "status": "host-verified, staged on phone",
+  "change": "observer.py uses stat at a requested 2 ms cadence on the specified first and last paths. It records actual cadence, creation and expected size, and source disappearance for moves. It never enumerates a live test folder.",
+  "evidence": "Host cp -a and mv tests detected the S1 endpoints. Name, size, sampled SHA-256, and move source-disappearance validation passed. The scripts are in the phone project race tools directory.",
+  "limits": "Sentinel intervals are proxies for whole-operation completion. More files may finish after the sentinels during parallel copy."
+}
