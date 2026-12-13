@@ -1,1 +1,1 @@
-{"id": "c84c9ea2ff6f", "cmd": "set -eu\ncd \"$HOME/downloads/strataview-files-termux/research-20261213-FEOeCp\"\ntest \"$(cat pilot-shared.exit)\" = 0\nprintf 'versions: ' >&2; nnn -V >&2; yazi --version >&2; strace -V | head -n1 >&2\nprintf '%s\\n' 'confirmation:' >&2; tail -4 confirmation.log >&2\ngzip -9c pilot-shared.json | base64 -w0"}
+{"id": "ed5545cc49b9", "cmd": "uname -a"}
