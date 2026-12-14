@@ -1,8 +1,8 @@
 {
-  "id": "9015a3c8",
-  "cmd": "date; python3 --version; termux-battery-status | tr -d \"\\n \" | grep -o \"percentage[^,]*\\|temperature[^,]*\\|status[^,]*\" | tr \"\\n\" \" \"; ls -ld /storage/emulated/0/test 2>&1 | cut -c1-80",
+  "id": "a05eb21a",
+  "cmd": "ls -la /storage/emulated/0/test | head -12; for d in /storage/emulated/0/test/*/; do echo \"$d: $(ls -A \"$d\" | head -200 | wc -l) entries (first 200 counted)\"; done",
   "returncode": 0,
-  "stdout": "Tue Dec 15 02:04:17 IST 2026\nPython 3.13.13\nstatus\":\"DISCHARGING\" temperature\":33.5 percentage\":50 drwxrws---. 5 u0_a311 media_rw 3452 Dec 14 07:50 /storage/emulated/0/test\n",
+  "stdout": "total 107\ndrwxrws---. 2 u0_a311 media_rw 57344 Dec 14 02:15 folder1\ndrwxrws---. 3 u0_a311 media_rw  3452 Dec 14 07:50 folder2\ndrwxrws---. 2 u0_a311 media_rw  3452 Dec 14 07:50 results\n-rw-rw----. 1 u0_a311 media_rw 56881 Dec 14 02:15 strataview-race.json\n/storage/emulated/0/test/folder1/: 200 entries (first 200 counted)\n/storage/emulated/0/test/folder2/: 1 entries (first 200 counted)\n/storage/emulated/0/test/results/: 1 entries (first 200 counted)\n",
   "stderr": "",
-  "timestamp": 1797280458
+  "timestamp": 1797280467
 }
