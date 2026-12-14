@@ -2,7 +2,7 @@
   "id": "bb42d495c7714068b23ec3bc3892aed1",
   "cmd": "set -eu\ndir=/storage/emulated/0/Download\ntarget=\"$dir/strataview-files-0.1.0-arm64.apk\"\ntest ! -L \"$target\"\nif [ ! -e \"$target\" ]; then\n  stage=$(mktemp -d \"$dir/strataview-apk-download-XXXXXX\")\n  curl --fail --location --silent --show-error --max-time 20 https://raw.githubusercontent.com/ShrimalHarshit/termux-relay/main/artifacts/strataview-files-0.1.0-arm64.apk -o \"$stage/strataview-files-0.1.0-arm64.apk\"\n  printf '%s  %s\\n' 00f4a0de74cd5b220e8845c1f2a48d694efc7f6566ff21ff2b5b9fc5ad2f478a \"$stage/strataview-files-0.1.0-arm64.apk\" | sha256sum -c -\n  mv -n \"$stage/strataview-files-0.1.0-arm64.apk\" \"$target\"\n  rmdir \"$stage\" || true\nfi\nprintf '%s  %s\\n' 00f4a0de74cd5b220e8845c1f2a48d694efc7f6566ff21ff2b5b9fc5ad2f478a \"$target\" | sha256sum -c -\nprintf 'Ready to open in Android: %s\\n' \"$target\"",
   "returncode": 0,
-  "stdout": "/storage/emulated/0/Download/strataview-apk-download-fTfn3d/strataview-files-0.1.0-arm64.apk: OK\n/storage/emulated/0/Download/strataview-files-0.1.0-arm64.apk: OK\nReady to open in Android: /storage/emulated/0/Download/strataview-files-0.1.0-arm64.apk\n",
+  "stdout": "/storage/emulated/0/Download/strataview-files-0.1.0-arm64.apk: OK\nReady to open in Android: /storage/emulated/0/Download/strataview-files-0.1.0-arm64.apk\n",
   "stderr": "",
-  "timestamp": 1797194870
+  "timestamp": 1797280413
 }
