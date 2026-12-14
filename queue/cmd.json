@@ -1,1 +1,1 @@
-{"id": "9015a3c8", "cmd": "date; python3 --version; termux-battery-status | tr -d \"\\n \" | grep -o \"percentage[^,]*\\|temperature[^,]*\\|status[^,]*\" | tr \"\\n\" \" \"; ls -ld /storage/emulated/0/test 2>&1 | cut -c1-80"}
+{"id": "a05eb21a", "cmd": "ls -la /storage/emulated/0/test | head -12; for d in /storage/emulated/0/test/*/; do echo \"$d: $(ls -A \"$d\" | head -200 | wc -l) entries (first 200 counted)\"; done"}
